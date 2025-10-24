@@ -1,0 +1,35 @@
+textarea {
+    display: block;
+    margin: 1rem;
+    padding: 1rem;
+    height: 25vh;
+    width: 70vw;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.header {
+    font-size: 55px;
+    padding: 1rem;
+    text-align: center;
+    background-color: #61f738;
+}
+
+#btn-translate {
+    background-color: #8a2be2;
+    border-radius: 15px;
+    height: 8vh;
+    width: 25vw;
+    font-size: larger;
+    margin-left: 28vw;
+    cursor: pointer;
+}
+
+.footer {
+    font-size: 50px;
+    align-items: center;
+    margin-top: 10rem;
+    height: 8rem;
+    background-color: #8798de;
+    text-align: center;
+}
